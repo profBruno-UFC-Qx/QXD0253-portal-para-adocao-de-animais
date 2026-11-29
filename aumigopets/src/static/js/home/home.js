@@ -1,34 +1,6 @@
 const API_URL = 'http://localhost:1337';
 
-const FEATURED_SERVICES = [
-    {
-        id: 'banho-tosa',
-        matchKeywords: ['banho', 'tosa'],
-        name: 'Banho & Tosa Completa',
-        description: 'Banho com produtos específicos para pelagem, secagem cuidadosa e tosa higiênica ou na régua.',
-        priceFrom: 'A partir de R$ 55,00',
-        image: '/images/image2.avif',
-        alt: 'Cães felizes ao ar livre'
-    },
-    {
-        id: 'consulta-veterinaria',
-        matchKeywords: ['consulta', 'veterin'],
-        name: 'Consulta Veterinária',
-        description: 'Avaliação clínica preventiva, orientações de vacinação e acompanhamento da saúde do seu pet.',
-        priceFrom: 'A partir de R$ 110,00',
-        image: '/images/image1.jpg',
-        alt: 'Cão e gato convivendo com tranquilidade'
-    },
-    {
-        id: 'cuidados-felinos',
-        matchKeywords: ['gato', 'felin'],
-        name: 'Cuidados Especiais para Gatos',
-        description: 'Atendimento tranquilo e adaptado ao temperamento dos gatos, com escovação e higiene.',
-        priceFrom: 'A partir de R$ 65,00',
-        image: '/images/image3.avif',
-        alt: 'Gato em ambiente acolhedor'
-    }
-];
+const FEATURED_SERVICES = [];
 
 function formatFeaturedPrice(value) {
     const num = Number(value);
