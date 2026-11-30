@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Dashboard do Proprietário</title>
+   <link rel="stylesheet" href="/css/user/style.css">
+   <link rel="stylesheet" href="/css/admin/owner-dashboard.css">
+</head>
+<body>
+   <div class="app">
+      <aside class="sideBar">
+         <section class="logo">
+            <img src="/images/logo.webp" alt="AumigoPet" class="logo">
+         </section>
+
+         <nav class="menu" aria-label="Menu do proprietário">
+            <a class="active" href="#" data-dashboard-option="pipeline">&#x1F4CA; Pipeline</a>
+            <a href="#" data-dashboard-option="agenda">&#x1F4C5; Gestão de Agenda</a>
+            <a href="#" data-dashboard-option="servicos">&#x1F4DD; Serviços &amp; Preços</a>
+            <a href="#" data-dashboard-option="clientes">&#x1F465; Tutores &amp; Pets</a>
+            <a href="#" data-dashboard-option="financeiro">&#x1F4B0; Caixa &amp; Financeiro</a>
+            <a href="#" data-dashboard-option="relatorios">&#x1F4C8; Relatórios &amp; Lucro</a>
+            <a href="#" data-dashboard-option="avaliacoes">&#x2B50; Avaliações</a>
+         </nav>
+
+         <a class="logout" href="#">Sair da Conta</a>
+      </aside>
+
+      <main class="dashboardMain">
+         <header class="topBar">
+            <h1>Painel Administrativo</h1>
+         </header>
+
+         <section class="content" id="dashboard-content" aria-live="polite">
+            <!-- Conteúdo carregado pelo JavaScript -->
+         </section>
+      </main>
+   </div>
+
+   <script type="module" src="/js/admin/main.js"></script>
+</body>
+</html>
+
+<!-- responsividade -->
